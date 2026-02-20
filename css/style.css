@@ -1,0 +1,115 @@
+/* Limpar formatações */
+* {
+    margin: 0;
+    padding: 0;
+}
+/* Formatação Genéricas */
+body {
+    font-size: 16px;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    background-color: #c4c4c4;
+}
+
+h1 {
+    color: #252525;
+    font-size: 40px;
+}
+
+h2 {
+    color: #06c;
+}
+
+h3 {
+    color: #565656;
+    border-color: #ccc;
+    padding: 5px;
+}
+
+/* Header */
+#header {
+    background-color: #06c;
+    padding: 15px;
+    text-align: center;
+}
+
+#logo, #menu {
+    padding: 10px;   
+}
+#header a:link, #header a:visited {
+    color: #fff;
+    padding: 8px 12px;
+}
+
+#header a:hover {
+    color: #06c;
+    background: #fff;
+    text-decoration: none;
+}
+.white {
+    color: #fff;
+}
+
+/* Content */
+#content {
+    width: 920px;
+    margin: 0 auto;
+    padding: 15px;
+}
+#posts {
+    width: 660px;
+    float: left;
+}
+.post {
+    padding: 20px;
+    margin-bottom: 20px;
+    background: #fff;
+    text-align: justify;
+}
+.data-post {
+    font-size: 13px;
+    border-bottom: 1px solid #06c;
+    padding-bottom: 10px;
+    margin-bottom: 10px;
+    display: block;
+}
+
+.img-post {
+    width: 620px;
+}
+/* Right Side */
+#right-side {
+    width: 240px;
+    float: right;
+
+    position: sticky;
+    top: 20px; /* distância do topo ao grudar */
+}
+.content-right {
+    background: #fff;
+    padding: 10px;
+    margin-bottom: 20px;
+}
+.post-right {
+    font-size: 13px;
+    padding: 5px;
+    border-bottom: 1px dotted #ccc;
+}
+/* Formatação dos links */
+* {
+    text-decoration: none;
+}
+a:link, a:visited {
+    color: #06c;
+}
+a:hover {
+    text-decoration: underline;
+}
+/* Footer */
+#footer {
+    clear: both;
+    text-align: center;
+    padding: 15px;
+    background: #fff;
+    color: #06c;
+}
+
